@@ -17,7 +17,7 @@ For Example `eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiSm9lIENvZGVyIn0.5dlp7GmziL2QS06sZg
 2. **Payload**  `eyJuYW1lIjoiSm9lIENvZGVyIn0 `
 3. **Signature** `5dlp7GmziL2QS06sZgK4mtaqv0_xX4oFUuTDh1zHK4U`
 
-For further information see the video presentation of [What is the Structure of JWT](https://youtu.be/_XbXkVdoG_0)(https://www.youtube.com/watch?v=soGRyl9ztjI), really well explained.
+For further information see the video presentation of [What is the Structure of JWT](https://youtu.be/_XbXkVdoG_0), really well explained.
 
 
 ## JWT Best Security Implementation
