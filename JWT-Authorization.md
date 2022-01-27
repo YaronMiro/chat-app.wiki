@@ -35,8 +35,7 @@ Your JWT is protected from being stolen in an XSS and you're protected from XSRF
 
 The following resources have further information on securing your client and service from `XSS` or `CSRF \ XSRF` attacks
 
-#### Resources:
-
+**Resources:**
 * [Token Based Authentication for Single Page Apps (SPAs) - Article](https://stormpath.com/blog/token-auth-spa)
 * [Build Secure User Interfaces Using JWT - Article](https://stormpath.com/blog/build-secure-user-interfaces-using-jwts/)
 * [The Ultimate Guide to handling JWTs on frontend clients - Article](https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/)
