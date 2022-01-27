@@ -1,12 +1,11 @@
-### What is JWT Authorization
-[Video Presentation](https://www.youtube.com/watch?v=soGRyl9ztjI) 
+## What is JWT Authorization
+[What is JWT Authorization - Video Presentation](https://www.youtube.com/watch?v=soGRyl9ztjI) 
 
 ## JWT Best Security Implementation
 
-JWT can be described as a `Value Token` 
-
 My understanding was this:
 
+* JWT can be described as a `Value Token` 
 * Store JWT is an HTTPonly cookie.
 *  In that JWT, store a hashed version of an XSRF token.
 * Send the client the XSRF token when they sign in so they can store it in local storage
