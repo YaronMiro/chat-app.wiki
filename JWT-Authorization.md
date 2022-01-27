@@ -33,7 +33,7 @@ For further information see the video presentation of [What is the Structure of 
 
 Your JWT is protected from being stolen in an XSS and you're protected from XSRF. XSS could still execute on your browser but could only do damage for that session in the browser. Ultimately, You couldn't stop someone from writing a really detailed script that just ran on your browser, so conventional safeties to protect from XSS are still needed by the web developer.
 
-The following resources have further information on securing your client and service from `XSS` or `CSRF \ XSRF` attacks
+The following resources have further information on securing your client and service from `XSS` or `CSRF\XSRF` attacks
 
 **Resources:**
 * [Token Based Authentication for Single Page Apps (SPAs) - Article](https://stormpath.com/blog/token-auth-spa)
