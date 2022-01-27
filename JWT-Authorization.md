@@ -4,6 +4,7 @@ JWT can be described as a Value Token and it is part of the `Authorization` proc
 It is been generated after the `Authentication` process took place and was successful. The authentication process is been evaluated by providing identification credentials such as login token or name & password to authenticate.
 
 For further information see the video presentation of [What is JWT Authorization](https://www.youtube.com/watch?v=soGRyl9ztjI), really well explained.
+You can also see the [Wikipedia - JSON_Web_Token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 
 ## What is the Structure of JWT?
 
@@ -19,8 +20,11 @@ For Example `eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiSm9lIENvZGVyIn0.5dlp7GmziL2QS06sZg
 
 For further information see the video presentation of [What is the Structure of JWT](https://youtu.be/_XbXkVdoG_0), really well explained.
 
+## Where to Store your JWT
 
-## JWT Best Security Implementation
+* For further information read the article [Where to Store your JWTs – Cookies vs HTML5 Web Storage](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage), really well explained.
+
+## JWT Best Security Practices
 
 * Store JWT is an HTTPonly cookie.
 * In that JWT, store a hashed version of an XSRF token.
@@ -29,15 +33,19 @@ For further information see the video presentation of [What is the Structure of 
 
 Your JWT is protected from being stolen in an XSS and you're protected from XSRF. XSS could still execute on your browser but could only do damage for that session in the browser. Ultimately, You couldn't stop someone from writing a really detailed script that just ran on your browser, so conventional safeties to protect from XSS are still needed by the web developer.
 
-## Resources (Video and Articles)
+The following resources have further information on securing your client and service from `XSS` or `CSRF \ XSRF` attacks
 
+#### Resources:
 
-
-* [Wikipedia - JSON_Web_Token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 * [Token Based Authentication for Single Page Apps (SPAs) - Article](https://stormpath.com/blog/token-auth-spa)
-* [Where to Store your JWTs – Cookies vs HTML5 Web Storage - Article](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage)
 * [Build Secure User Interfaces Using JWT - Article](https://stormpath.com/blog/build-secure-user-interfaces-using-jwts/)
-* [JWT Toturial using NodeJs & React (Refresh Token | Auto Refresh Token) - Video](https://youtu.be/Yh5Lil03tpI)
 * [The Ultimate Guide to handling JWTs on frontend clients - Article](https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/)
 * [React Authentication: How to Store JWT in a Cookie - Article](https://medium.com/@ryanchenkie_40935/react-authentication-how-to-store-jwt-in-a-cookie-346519310e81)
-* [Summarized flow to use JWT and protect against CSRF attack - Article](https://stackoverflow.com/a/37922614)
+
+## JWT Toturials using NodeJs & React
+The [JWT Vidoe Tutorial using NodeJs & React](https://youtu.be/Yh5Lil03tpI) will cover the usage of:
+* JWT Token
+* Refresh Token
+* Auto Refresh Token
+
+The following article [React Authentication: How to Store JWT in a Cookie](https://medium.com/@ryanchenkie_40935/react-authentication-how-to-store-jwt-in-a-cookie-346519310e81) demonstrate the usage of JWT with React.
