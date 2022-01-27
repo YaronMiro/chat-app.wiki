@@ -1,6 +1,5 @@
-[What is JWT Authorization - Video](https://www.youtube.com/watch?v=soGRyl9ztjI) 
-### [What is JWT Authorization - Video](https://www.youtube.com/watch?v=soGRyl9ztjI) 
-
+### What is JWT Authorization
+[Video Presentation](https://www.youtube.com/watch?v=soGRyl9ztjI) 
 
 ## JWT Best Security Implementation
 
