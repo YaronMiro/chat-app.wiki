@@ -1,4 +1,8 @@
-## JWT (Value Token)
+[What is JWT Authorization - Video](https://www.youtube.com/watch?v=soGRyl9ztjI) 
+### [What is JWT Authorization - Video](https://www.youtube.com/watch?v=soGRyl9ztjI) 
+
+
+## JWT Best Security Implementation
 
 JWT can be described as a `Value Token` 
 
@@ -11,9 +15,8 @@ My understanding was this:
 
 Your JWT is protected from being stolen in an XSS and you're protected from XSRF. XSS could still execute on your browser but could only do damage for that session in the browser. Ultimately, You couldn't stop someone from writing a really detailed script that just ran on your browser, so conventional safeties to protect from XSS are still needed by the web developer.
 
-## Resources
+## Resources (Video and Articles)
 
-[What is JWT Authorization - Video](https://www.youtube.com/watch?v=soGRyl9ztjI) 
 
 [What is the Structure of JWT  - Video](https://youtu.be/_XbXkVdoG_0)
 
