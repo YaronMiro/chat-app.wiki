@@ -4,4 +4,4 @@ This App is a demo application for using the best practices for secure Authentic
 It covers secure communication between a given user on a client application and a given micro-service, and also secure communication between
 a given micro-service to another micro-service.
 
-In terms of security it provides protection against `XSS`, `CSRF\XSRF` attacks and uses the `JWT` to Authorise and manage the given user session.
+In terms of security it provides protection against `XSS`, `CSRF\XSRF` attacks and uses the `JWT` to authorise and manage the given user session.
