@@ -1,4 +1,4 @@
-## What is JWT Authorization?
+## JWT Authorization
 JWT can be described as a Value Token and it is part of the `Authorization` process.
 
 It is been generated after the `Authentication` process took place and was successful. The authentication process is been evaluated by providing identification credentials such as login token or name & password to authenticate.
@@ -6,7 +6,7 @@ It is been generated after the `Authentication` process took place and was succe
 For further information see the video presentation of [What is JWT Authorization](https://www.youtube.com/watch?v=soGRyl9ztjI), really well explained.
 You can also see the [Wikipedia - JSON_Web_Token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 
-## What is the Structure of JWT?
+## Structure of JWT
 
 A JWS (the most common type of JWT) contains three parts separated by a dot (.).
 
@@ -20,7 +20,7 @@ For Example `eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiSm9lIENvZGVyIn0.5dlp7GmziL2QS06sZg
 
 For further information see the video presentation of [What is the Structure of JWT](https://youtu.be/_XbXkVdoG_0), really well explained.
 
-## Where to Store your JWT
+## Storing JWT
 
 * For further information read the article [Where to Store your JWTs – Cookies vs HTML5 Web Storage](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage), really well explained.
 
@@ -41,7 +41,7 @@ The following resources have further information on securing your client and ser
 * [The Ultimate Guide to handling JWTs on frontend clients - Article](https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/)
 * [React Authentication: How to Store JWT in a Cookie - Article](https://medium.com/@ryanchenkie_40935/react-authentication-how-to-store-jwt-in-a-cookie-346519310e81)
 
-## JWT Toturials using NodeJs & React
+## JWT Tutorials using Node.js & React
 The [JWT Vidoe Tutorial using NodeJs & React](https://youtu.be/Yh5Lil03tpI) will cover the usage of:
 * JWT Token
 * Refresh Token
