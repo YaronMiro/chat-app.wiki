@@ -7,3 +7,5 @@ See this bottlejs [library](https://www.npmjs.com/package/bottlejs) it is been u
 ## How to test Express App with Jest
 See this Jest Express [library](https://github.com/jameswlane/jest-express) learn how to mock express on jest unit test.
 
+* Jest Official [Docs](https://jestjs.io/docs/getting-started).
+
