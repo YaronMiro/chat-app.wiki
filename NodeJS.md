@@ -17,6 +17,10 @@ See this Express Validator [library](https://express-validator.github.io/) learn
 ## Logging with Winston and Node.js
 See this [Article](https://www.section.io/engineering-education/logging-with-winston/) to learn how to use Winston with Node.js, it is very recommended.
 
+## Using Babel and Nodemon with Node.js
+See this [Article](https://www.codementor.io/@michaelumanah/how-to-set-up-babel-7-and-nodemon-with-node-js-pbj7cietc) to learn how to set up Nodemon with Babel with Node.js, it is very recommended.
 
+## Using Babel to add Decorators support to Node.js.
+See this [Article](https://babeljs.io/docs/en/babel-plugin-proposal-decorators) to learn how to set up Babel with Decorators, it is very recommended.
 
 
