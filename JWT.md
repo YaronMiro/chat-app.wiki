@@ -45,6 +45,11 @@ The following resources have further information on securing your client and ser
 The [JWT Vidoe Tutorial using NodeJs & React](https://youtu.be/Yh5Lil03tpI) will cover the usage of:
 * JWT Token
 * Refresh Token
-* Auto Refresh Token
+* Auto Refresh Token   
 
-The following article [React Authentication: How to Store JWT in a Cookie](https://medium.com/@ryanchenkie_40935/react-authentication-how-to-store-jwt-in-a-cookie-346519310e81) demonstrate the usage of JWT with React.
+The following video series [NodeJS API Authentication](https://www.youtube.com/watch?v=KiNBhjeMI4Y&list=PLdHg5T0SNpN0ygjV4yGXNct25jY_ue70U) (20 episodes) demonstrates the usage on a node.js.
+
+The following video series [Role Based Access Control](https://www.youtube.com/watch?v=-Md2fOgQEbk&list=PLdHg5T0SNpN2Tw-PL7dvwLQS6mx4Z5PH9) (13 episodes) demonstrates the usage on a node.js.
+
+The following article [React Authentication: How to Store JWT in a Cookie](https://medium.com/@ryanchenkie_40935/react-authentication-how-to-store-jwt-in-a-cookie-346519310e81) demonstrates the usage of JWT with React.
+
